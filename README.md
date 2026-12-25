@@ -1,0 +1,2 @@
+# .github
+PUBG Internal Cheat — Full PUBG cheat — aimbot, ESP, radar and utility modules in one overlay. Full build with every module unlocked, BattlEye bypassed, updated 25.12.2026 for Windows 10/11.
